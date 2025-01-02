@@ -2139,3 +2139,13 @@ p {
 .pb-225 {
   padding-bottom: 225px;
 }
+
+.w-algo {
+    width: 600px
+}
+
+@media (max-width: 767px) {
+    .w-algo {
+        width: 100%
+    }
+}
