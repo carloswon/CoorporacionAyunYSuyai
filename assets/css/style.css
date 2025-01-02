@@ -689,7 +689,7 @@ p {
 }
 
 .header-hero-image img {
-  max-width: 650px;
+  max-width: 450px;
 }
 
 @media (max-width: 767px) {
